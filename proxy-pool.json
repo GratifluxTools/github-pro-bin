@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T17:30:56Z",
+  "generated_at": "2026-11-28T17:35:52Z",
   "refresh_seconds": 600,
   "slots": {
     "1": {
@@ -10,13 +10,18 @@
       "port": 39727,
       "pinggy_host": "rssnw-4-155-237-6.run.pinggy-free.link",
       "started_at": "2026-11-28T16:40:42Z",
-      "updated_at": "2026-11-28T17:30:56Z",
+      "updated_at": "2026-11-28T17:35:52Z",
       "expires_at": "2026-11-28T17:40:42Z",
       "speed_mbps": 67.33,
       "connections": 0,
       "dns_baseline": {
         "record": null,
         "record_id": null
+      },
+      "pending": {
+        "run_id": "46171320707",
+        "status": "starting",
+        "updated_at": "2026-11-28T17:35:52Z"
       }
     }
   },
@@ -29,9 +34,9 @@
       "connections": 0,
       "started_at": "2026-11-28T16:40:42Z",
       "expires_at": "2026-11-28T17:40:42Z",
-      "updated_at": "2026-11-28T17:30:56Z",
+      "updated_at": "2026-11-28T17:35:52Z",
       "status": "online"
     }
   ],
-  "updated_at": "2026-11-28T17:30:56Z"
+  "updated_at": "2026-11-28T17:35:52Z"
 }
