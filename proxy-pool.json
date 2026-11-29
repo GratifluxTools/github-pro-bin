@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T08:20:06Z",
+  "generated_at": "2026-11-29T08:20:09Z",
   "refresh_seconds": 600,
   "slots": {
     "1": {
@@ -10,7 +10,7 @@
       "port": 41303,
       "pinggy_host": "zypzy-20-80-78-136.run.pinggy-free.link",
       "started_at": "2026-11-29T07:24:53Z",
-      "updated_at": "2026-11-29T08:20:06Z",
+      "updated_at": "2026-11-29T08:20:09Z",
       "expires_at": "2026-11-29T08:24:53Z",
       "speed_mbps": 63.29,
       "connections": 0,
@@ -21,7 +21,11 @@
       "pending": {
         "run_id": "46242086411",
         "status": "starting",
-        "updated_at": "2026-11-29T08:20:06Z"
+        "updated_at": "2026-11-29T08:20:06Z",
+        "dns_baseline": {
+          "record": null,
+          "record_id": null
+        }
       }
     }
   },
@@ -34,9 +38,9 @@
       "connections": 0,
       "started_at": "2026-11-29T07:24:53Z",
       "expires_at": "2026-11-29T08:24:53Z",
-      "updated_at": "2026-11-29T08:20:06Z",
+      "updated_at": "2026-11-29T08:20:09Z",
       "status": "online"
     }
   ],
-  "updated_at": "2026-11-29T08:20:06Z"
+  "updated_at": "2026-11-29T08:20:09Z"
 }
