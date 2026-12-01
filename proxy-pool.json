@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T02:58:51Z",
+  "generated_at": "2026-12-01T03:03:48Z",
   "refresh_seconds": 600,
   "slots": {
     "2": {
@@ -26,13 +26,18 @@
       "port": 41097,
       "pinggy_host": "schai-20-80-164-250.run.pinggy-free.link",
       "started_at": "2026-12-01T02:08:38Z",
-      "updated_at": "2026-12-01T02:58:51Z",
+      "updated_at": "2026-12-01T03:03:48Z",
       "expires_at": "2026-12-01T03:08:38Z",
       "speed_mbps": 61.46,
       "connections": 4,
       "dns_baseline": {
         "record": null,
         "record_id": null
+      },
+      "pending": {
+        "run_id": "46565725431",
+        "status": "starting",
+        "updated_at": "2026-12-01T03:03:48Z"
       }
     }
   },
@@ -45,7 +50,7 @@
       "connections": 4,
       "started_at": "2026-12-01T02:08:38Z",
       "expires_at": "2026-12-01T03:08:38Z",
-      "updated_at": "2026-12-01T02:58:51Z",
+      "updated_at": "2026-12-01T03:03:48Z",
       "status": "online"
     },
     {
@@ -60,5 +65,5 @@
       "status": "online"
     }
   ],
-  "updated_at": "2026-12-01T02:58:51Z"
+  "updated_at": "2026-12-01T03:03:48Z"
 }
