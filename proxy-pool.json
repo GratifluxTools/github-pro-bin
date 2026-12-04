@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T03:50:06Z",
+  "generated_at": "2026-12-04T03:50:07Z",
   "refresh_seconds": 600,
   "slots": {
     "2": {
@@ -10,7 +10,7 @@
       "port": 41545,
       "pinggy_host": "douso-130-131-207-215.run.pinggy-free.link",
       "started_at": "2026-12-04T02:54:52Z",
-      "updated_at": "2026-12-04T03:50:06Z",
+      "updated_at": "2026-12-04T03:50:07Z",
       "expires_at": "2026-12-04T03:54:52Z",
       "speed_mbps": 8.17,
       "connections": 0,
@@ -21,7 +21,11 @@
       "pending": {
         "run_id": "47262082810",
         "status": "starting",
-        "updated_at": "2026-12-04T03:50:06Z"
+        "updated_at": "2026-12-04T03:50:06Z",
+        "dns_baseline": {
+          "record": null,
+          "record_id": null
+        }
       }
     }
   },
@@ -34,9 +38,9 @@
       "connections": 0,
       "started_at": "2026-12-04T02:54:52Z",
       "expires_at": "2026-12-04T03:54:52Z",
-      "updated_at": "2026-12-04T03:50:06Z",
+      "updated_at": "2026-12-04T03:50:07Z",
       "status": "online"
     }
   ],
-  "updated_at": "2026-12-04T03:50:06Z"
+  "updated_at": "2026-12-04T03:50:07Z"
 }
