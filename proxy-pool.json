@@ -1,8 +1,17 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-04T00:41:55Z",
+  "generated_at": "2026-12-04T00:42:50Z",
   "refresh_seconds": 600,
-  "slots": {},
+  "slots": {
+    "1": {
+      "run_id": "47238115532",
+      "status": "starting",
+      "server": "proxy1.rokko-st.com",
+      "started_at": "2026-12-04T00:42:50Z",
+      "updated_at": "2026-12-04T00:42:50Z",
+      "dns_baseline": null
+    }
+  },
   "proxies": [],
-  "updated_at": "2026-12-04T00:41:55Z"
+  "updated_at": "2026-12-04T00:42:50Z"
 }
