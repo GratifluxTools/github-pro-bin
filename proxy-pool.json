@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T01:58:14Z",
+  "generated_at": "2026-12-19T02:08:18Z",
   "refresh_seconds": 600,
   "slots": {
     "1": {
@@ -10,10 +10,10 @@
       "port": 35449,
       "pinggy_host": "ofbok-20-171-16-147.run.pinggy-free.link",
       "started_at": "2026-12-19T01:18:02Z",
-      "updated_at": "2026-12-19T01:58:14Z",
+      "updated_at": "2026-12-19T02:08:18Z",
       "expires_at": "2026-12-19T02:18:02Z",
-      "speed_mbps": 46.68,
-      "connections": 12,
+      "speed_mbps": 44.1,
+      "connections": 6,
       "dns_baseline": {
         "record": null,
         "record_id": null
@@ -25,13 +25,13 @@
       "slot": 1,
       "server": "proxy1.rokko-st.com",
       "port": 35449,
-      "speed_mbps": 46.68,
-      "connections": 12,
+      "speed_mbps": 44.1,
+      "connections": 6,
       "started_at": "2026-12-19T01:18:02Z",
       "expires_at": "2026-12-19T02:18:02Z",
-      "updated_at": "2026-12-19T01:58:14Z",
+      "updated_at": "2026-12-19T02:08:18Z",
       "status": "online"
     }
   ],
-  "updated_at": "2026-12-19T01:58:14Z"
+  "updated_at": "2026-12-19T02:08:18Z"
 }
