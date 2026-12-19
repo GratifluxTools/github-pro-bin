@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T17:34:21Z",
+  "generated_at": "2026-12-19T17:34:22Z",
   "refresh_seconds": 600,
   "slots": {
     "1": {
@@ -10,7 +10,7 @@
       "port": 44001,
       "pinggy_host": "zikoj-4-150-183-129.run.pinggy-free.link",
       "started_at": "2026-12-19T16:39:03Z",
-      "updated_at": "2026-12-19T17:34:21Z",
+      "updated_at": "2026-12-19T17:34:22Z",
       "expires_at": "2026-12-19T17:39:03Z",
       "speed_mbps": 43.92,
       "connections": 0,
@@ -21,7 +21,11 @@
       "pending": {
         "run_id": "50518003941",
         "status": "starting",
-        "updated_at": "2026-12-19T17:34:21Z"
+        "updated_at": "2026-12-19T17:34:21Z",
+        "dns_baseline": {
+          "record": null,
+          "record_id": null
+        }
       }
     }
   },
@@ -34,9 +38,9 @@
       "connections": 0,
       "started_at": "2026-12-19T16:39:03Z",
       "expires_at": "2026-12-19T17:39:03Z",
-      "updated_at": "2026-12-19T17:34:21Z",
+      "updated_at": "2026-12-19T17:34:22Z",
       "status": "online"
     }
   ],
-  "updated_at": "2026-12-19T17:34:21Z"
+  "updated_at": "2026-12-19T17:34:22Z"
 }
