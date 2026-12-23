@@ -1,31 +1,22 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T00:38:35Z",
+  "generated_at": "2026-12-23T00:38:38Z",
   "refresh_seconds": 600,
   "slots": {
     "1": {
-      "run_id": "51200388999",
+      "run_id": "51210155233",
       "status": "online",
       "server": "proxy1.rokko-st.com",
-      "port": 45831,
-      "pinggy_host": "hhrii-4-242-195-157.run.pinggy-free.link",
-      "started_at": "2026-12-22T23:43:00Z",
-      "updated_at": "2026-12-23T00:38:35Z",
-      "expires_at": "2026-12-23T00:43:00Z",
-      "speed_mbps": 52.95,
+      "port": 44525,
+      "pinggy_host": "gznuz-3-41-210-69.run.pinggy-free.link",
+      "started_at": "2026-12-23T00:38:38Z",
+      "updated_at": "2026-12-23T00:38:38Z",
+      "expires_at": "2026-12-23T01:38:38Z",
+      "speed_mbps": 54.87,
       "connections": 0,
       "dns_baseline": {
         "record": null,
         "record_id": null
-      },
-      "pending": {
-        "run_id": "51210155233",
-        "status": "starting",
-        "updated_at": "2026-12-23T00:38:33Z",
-        "dns_baseline": {
-          "record": null,
-          "record_id": null
-        }
       }
     }
   },
@@ -33,14 +24,14 @@
     {
       "slot": 1,
       "server": "proxy1.rokko-st.com",
-      "port": 45831,
-      "speed_mbps": 52.95,
+      "port": 44525,
+      "speed_mbps": 54.87,
       "connections": 0,
-      "started_at": "2026-12-22T23:43:00Z",
-      "expires_at": "2026-12-23T00:43:00Z",
-      "updated_at": "2026-12-23T00:38:35Z",
+      "started_at": "2026-12-23T00:38:38Z",
+      "expires_at": "2026-12-23T01:38:38Z",
+      "updated_at": "2026-12-23T00:38:38Z",
       "status": "online"
     }
   ],
-  "updated_at": "2026-12-23T00:38:35Z"
+  "updated_at": "2026-12-23T00:38:38Z"
 }
